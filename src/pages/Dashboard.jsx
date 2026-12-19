@@ -616,3 +616,4 @@ export default function Dashboard() {
 //12.16.2026 Had a rest day, went to FIN1 review session, then the HBS holiday party, then ran errands (got toilet paper and paper towels at Target and RX bars at Whole Foods), followed by dinner at B2J, and went to bed
 //12.17.2026 Had FIN1 final today (fucked it up bad), and then went to exchange sweater size at The Andover Shop (ended up exchanging color and size, from navy to moss and small to medium), before having dinner at Cafe Sushi, and ended the night going to Grafton's for Caton's Goodbye Drinks and drove home with Jay Huang, and sorted my cases and prepped for LEAD
 //12.18.2026 Had LEAD and finished finals today!
+//12.19.2026 Flew to San Diego (SJD) today
