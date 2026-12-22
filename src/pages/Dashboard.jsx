@@ -618,3 +618,4 @@ export default function Dashboard() {
 //12.18.2026 Had LEAD and finished finals today!
 //12.19.2026 Flew to San Diego (SJD) today
 //12.20.2026 Made it to Cabo today
+//12.21.2026 Second day in Cabo, had dinner at Sunset Monalisa (8/10)
