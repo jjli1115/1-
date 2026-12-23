@@ -619,3 +619,4 @@ export default function Dashboard() {
 //12.19.2026 Flew to San Diego (SJD) today
 //12.20.2026 Made it to Cabo today
 //12.21.2026 Second day in Cabo, had dinner at Sunset Monalisa (8/10)
+//12.22.2026 Third day in Cabo, booked the fishing excursion for Friday (Christmas), and found a very good sushi counter (MeMo Nigiri Bar)
