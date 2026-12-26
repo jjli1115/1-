@@ -622,3 +622,4 @@ export default function Dashboard() {
 //12.22.2026 Third day in Cabo, booked the fishing excursion for Friday (Christmas), and found a very good sushi counter (MeMo Nigiri Bar)
 //12.23.2026 Fourth day in Cabo, played pickle ball, and ate tacos in downtown Cabo
 //12.24.2026 Fifth day in Cabo, Matt got sick so canceled fishing tomorrow, went to San Jose del Cabo for dinner
+//12.25.2026 Sixth day in Cabo, it's Christmas today, hung out on the rooftop pool and got dinner at Toro
