@@ -629,3 +629,4 @@ export default function Dashboard() {
 //12.29.2026 Woke up and called Nobita Shu (Leland prospective client, quiet Chinese international student with camera off), then got coffee with Ian at Campbell Philz (ran into Collin and Milan), before going to Best Buy Almaden to pick up a charging pack for my Whoop, and then went home to eat dinner, and sorted out Jennifer's CES ticket and the FinanceBench recruitment messages
 //12.30.2026 Woke up and went to pick up Portugese egg tarts today, then went to a very good cafe by downtown San Jose, before going to do my Global Entry interview, followed by dinner with Mom at SiJie, and then got groceries at Whole Foods and went home, also learned we got another BMW today
 //12.31.2026 It's New Year's Eve, to a phenomenal 2027.
+//01.01.2027 First day of 2027, got coffee with Vivaan and Pastor Dang, picked up dinner for the fam at Miyakko, and went to Somu's to surprise him for his birthday
